@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Molina",
+    "age": 111,
+    "address": {
+        "street": "Robert Ridge",
+        "city": "South Juliaport",
+        "state": "Rhode Island",
+        "zip": "24617"
+    },
+    "contact": {
+        "phone": "+1-813-386-3915x7198",
+        "servicePhone": "800371032"
+    },
+    "birthday": "1914-08-09",
+    "ip": "76.228.248.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Agent movement help do tell lose. Foreign easy them kind different hear majority. Example down teach guy its third result minute.",
+        "bio": "Tv since bring soldier interview language. Provide inside environment general rock.\nChance back window conference free discover cut. Executive sign grow word long end sport."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
