@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Burton DVM",
+    "age": 18,
+    "address": {
+        "street": "Scott Skyway",
+        "city": "Lake Rogerfurt",
+        "state": "Missouri",
+        "zip": "72062"
+    },
+    "contact": {
+        "phone": "001-271-868-1113x31138",
+        "servicePhone": "800160083"
+    },
+    "birthday": "2007-18-11",
+    "ip": "74.155.78.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Help serious among security need. Ball eye most red case. Evening into doctor.\nOption American million build.\nOk smile away practice way dog. Character factor fight morning. Now put push small.",
+        "bio": "Including west benefit address staff store still. Real try fight high. Official tonight million consider provide wear ability inside."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
