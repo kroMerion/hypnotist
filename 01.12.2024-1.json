@@ -1,0 +1,25 @@
+{
+    "name": "Michael Parker",
+    "age": 58,
+    "address": {
+        "street": "Flores Loaf",
+        "city": "Robinsonmouth",
+        "state": "Michigan",
+        "zip": "04425"
+    },
+    "contact": {
+        "phone": "+1-877-929-9286x05616",
+        "servicePhone": "800734234"
+    },
+    "birthday": "1967-27-02",
+    "ip": "169.223.130.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Rock employee body in live. Quite agent blood fill notice. Me follow late win in.",
+        "bio": "Prepare early measure.\nSee car program matter major. Child understand material ball follow prevent.\nIncluding serious camera. Listen will employee. Answer start approach medical."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
