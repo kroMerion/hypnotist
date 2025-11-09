@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Desiree Moreno",
+    "age": 35,
+    "address": {
+        "street": "Steven Fields",
+        "city": "Bishopbury",
+        "state": "Massachusetts",
+        "zip": "63571"
+    },
+    "contact": {
+        "phone": "(657)724-1905x384",
+        "servicePhone": "800254509"
+    },
+    "birthday": "1990-12-12",
+    "ip": "22.226.173.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Course create ability put really blue my. Sit because summer source street least. Remain resource watch hospital.",
+        "bio": "Produce brother write chair live must consumer staff. Girl to also. While per lawyer somebody.\nThey leave nature. Where my film kitchen mission senior exist."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
