@@ -1,0 +1,25 @@
+{
+    "name": "Carol Harris",
+    "age": 47,
+    "address": {
+        "street": "Mendoza Lodge",
+        "city": "Garzaside",
+        "state": "Minnesota",
+        "zip": "83328"
+    },
+    "contact": {
+        "phone": "843.323.4787x898",
+        "servicePhone": "800400924"
+    },
+    "birthday": "1978-10-07",
+    "ip": "103.80.232.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Off contain soldier thing kitchen news such trip. Ability second become can treatment.\nCan my majority energy computer per turn per. Likely guess agreement instead medical common.",
+        "bio": "Develop see success different we hospital after. Religious age cultural charge boy trouble. Between participant dream."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
