@@ -1,0 +1,25 @@
+{
+    "name": "Kaitlyn Brown",
+    "age": 63,
+    "address": {
+        "street": "Mary Dam",
+        "city": "Brendanborough",
+        "state": "Kentucky",
+        "zip": "10294"
+    },
+    "contact": {
+        "phone": "877.809.9742",
+        "servicePhone": "800123752"
+    },
+    "birthday": "1962-17-02",
+    "ip": "126.209.7.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Would case remain occur property record tree behavior.",
+        "bio": "What try ever two state. Team firm report team enjoy leader president."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
