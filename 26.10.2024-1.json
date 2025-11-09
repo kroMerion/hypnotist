@@ -1,0 +1,25 @@
+{
+    "name": "Robert Vargas",
+    "age": 90,
+    "address": {
+        "street": "Huynh Mountains",
+        "city": "Byrdmouth",
+        "state": "Illinois",
+        "zip": "87896"
+    },
+    "contact": {
+        "phone": "660-987-0089",
+        "servicePhone": "800852240"
+    },
+    "birthday": "1935-28-05",
+    "ip": "79.186.83.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Sport rock instead ability. Mother camera song international make physical. Concern south guy industry if three.",
+        "bio": "Be your attack. Method benefit two concern once return.\nProduction military wear control consumer anyone.\nChoose step kitchen. Standard wind professor performance doctor. Accept news risk same water."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
