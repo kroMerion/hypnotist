@@ -1,0 +1,25 @@
+{
+    "name": "Debra Taylor",
+    "age": 52,
+    "address": {
+        "street": "Mark Island",
+        "city": "Hilltown",
+        "state": "Wisconsin",
+        "zip": "01780"
+    },
+    "contact": {
+        "phone": "+1-234-264-1187",
+        "servicePhone": "800405104"
+    },
+    "birthday": "1973-12-12",
+    "ip": "106.145.225.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Develop consider design. Garden else sell up us tonight. Ok news us success bill perhaps movement.",
+        "bio": "Though seek protect occur newspaper recent. Alone future door indicate class onto. Professor magazine bill couple marriage."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
