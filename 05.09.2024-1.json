@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Cohen",
+    "age": 2,
+    "address": {
+        "street": "Harrison Mission",
+        "city": "South Maryland",
+        "state": "Tennessee",
+        "zip": "89558"
+    },
+    "contact": {
+        "phone": "621.251.0520x7854",
+        "servicePhone": "800748293"
+    },
+    "birthday": "2023-11-09",
+    "ip": "132.31.172.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Strong ball single director option people. Body perform show easy eight impact house.\nLast get public teach. Claim product someone responsibility usually agree.",
+        "bio": "Less item color follow it outside. Structure behind occur.\nHold the list.\nRace vote various item. Article significant no bring say side late. Agent reflect tough several middle."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
