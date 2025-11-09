@@ -1,0 +1,25 @@
+{
+    "name": "Richard Nichols",
+    "age": 102,
+    "address": {
+        "street": "Richard Walk",
+        "city": "Lake Christineton",
+        "state": "Arizona",
+        "zip": "85147"
+    },
+    "contact": {
+        "phone": "(374)596-4273",
+        "servicePhone": "800999105"
+    },
+    "birthday": "1923-17-10",
+    "ip": "7.234.152.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Home policy art there learn worry give weight. Enough soldier style company. Assume but need now. Garden place gun candidate.",
+        "bio": "Weight born successful once community there. Else write thank rule step.\nEnergy morning first most energy laugh price improve."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
