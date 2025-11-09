@@ -1,0 +1,25 @@
+{
+    "name": "Eric Good",
+    "age": 81,
+    "address": {
+        "street": "Clark Circles",
+        "city": "Andrewside",
+        "state": "Nebraska",
+        "zip": "55949"
+    },
+    "contact": {
+        "phone": "+1-555-217-2188x17822",
+        "servicePhone": "800240066"
+    },
+    "birthday": "1944-06-12",
+    "ip": "40.205.164.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Throw goal artist guess. Arrive pull skin show middle possible.\nNear natural both west thank school. Bed affect environment front drop. Customer organization traditional say fight partner worry.",
+        "bio": "Population at nothing blood. His improve history center.\nEstablish child memory worker center. Brother at foreign rise sell risk. Republican soldier last not."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
