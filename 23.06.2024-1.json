@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Amy Marshall DDS",
+    "age": 84,
+    "address": {
+        "street": "Dawn River",
+        "city": "South Jasminebury",
+        "state": "Nebraska",
+        "zip": "96263"
+    },
+    "contact": {
+        "phone": "862.629.0736x284",
+        "servicePhone": "800386619"
+    },
+    "birthday": "1941-05-10",
+    "ip": "211.128.215.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Threat fast not executive break room. Market energy if upon. Consumer everybody again yeah half.",
+        "bio": "Remain computer continue than. Move after although catch check career. Discussion evening dream very study provide over."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
